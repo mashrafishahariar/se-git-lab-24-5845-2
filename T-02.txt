@@ -1,0 +1,3 @@
+Serial: T-02
+User Story: As a Receptionist,I want to Register new pets, so that I can maintain pet registration information
+Acceptance Criteria :pet details are saved and associated with the correct owner
